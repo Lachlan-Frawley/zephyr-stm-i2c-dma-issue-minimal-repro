@@ -1,0 +1,8 @@
+# STM32F767ZI Nucleo board configuration
+
+# Copyright (c) 2019 Roland Ma
+# SPDX-License-Identifier: Apache-2.0
+
+if BOARD_TEST_REPRO
+
+endif # BOARD_TEST_REPRO

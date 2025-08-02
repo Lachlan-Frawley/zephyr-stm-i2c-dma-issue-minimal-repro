@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: Apache-2.0
+
+# Apparently needed or you get - undefined reference to `gpio_stm32_configure'
+CONFIG_GPIO=y
+
+# DMA
+CONFIG_DMA=y
+
+# I2C
+CONFIG_I2C=y
+CONFIG_I2C_STM32_V2_DMA=y

@@ -1,0 +1,6 @@
+board:
+  name: test_repro
+  full_name: Minimal reproducible using stm32F767ZI
+  vendor: st
+  socs:
+    - name: stm32f767xx
